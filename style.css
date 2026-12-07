@@ -61,6 +61,10 @@ a:hover { text-decoration-thickness: 4px; }
 .cap:nth-child(4) { --x: 62; --y: 56; --w: 36; --f: 4.8; } /* Autobaterie: bez barvy třídění */
 .cap:nth-child(5) { --x: 4;  --y: 72; --w: 36; --f: 4.8; background: #fff; color: var(--ink); border: 0.9cqw solid var(--ink); } /* Katalyzátory */
 .cap:nth-child(6) { --x: 22; --y: 36; --w: 40; --f: 5; background: var(--red); } /* Elektroodpad: červený */
+.cap > a { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 2cqw; border-radius: 50%; color: inherit; text-decoration: none; transition: transform 0.15s; }
+.cap > a:hover, .cap > a:focus-visible { transform: scale(1.06); background: inherit; box-shadow: 0 0 0 0.9cqw var(--ink); }
+.cap:nth-child(5) > a:hover { box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .cap > a { transition: none; } }
 .cap--photo { --x: 72; --y: 0; --w: 24; padding: 0; overflow: hidden; }
 .cap--photo img { width: 100%; height: 100%; object-fit: cover; }
 .hero__go { margin: 28px auto 0; }
@@ -138,10 +142,7 @@ a:hover { text-decoration-thickness: 4px; }
 .fleet figure { margin: 0; }
 .fleet img { border-radius: 24px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 .zoom { display: block; border-radius: 24px; cursor: pointer; position: relative; }
-/* značka zvětšení: je vidět i na dotykovém displeji, kde není kurzor */
-.zoom::after { content: "+"; position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; padding-top: 3px; background: var(--ink); color: #fff; font: 700 1.75rem/1 var(--display); }
 .zoom:hover img { filter: brightness(0.88); }
-.zoom:hover::after { background: var(--blue); }
 .fleet figcaption { font: 700 1.0625rem/1.2 var(--display); padding: 8px 4px 0; }
 
 /* Kontakt */
@@ -151,6 +152,7 @@ a:hover { text-decoration-thickness: 4px; }
 .big { font: 800 1.875rem/1.1 var(--display); }
 .siteimgs { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; max-width: none; }
 .siteimgs img { border-radius: 20px; }
+.map { display: block; width: 100%; aspect-ratio: 4 / 3; min-height: 300px; margin-top: 12px; border: 0; border-radius: 20px; }
 .people { display: grid; gap: 0 32px; }
 .people li { padding: 16px 0; border-top: 2px solid var(--tint); }
 .people p { margin: 0; overflow-wrap: anywhere; }
