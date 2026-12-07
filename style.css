@@ -137,20 +137,11 @@ a:hover { text-decoration-thickness: 4px; }
 .fleet { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 14px; }
 .fleet figure { margin: 0; }
 .fleet img { border-radius: 24px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
-.zoom { display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: 24px; cursor: pointer; position: relative; }
+.zoom { display: block; border-radius: 24px; cursor: pointer; position: relative; }
 /* značka zvětšení: je vidět i na dotykovém displeji, kde není kurzor */
 .zoom::after { content: "+"; position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; padding-top: 3px; background: var(--ink); color: #fff; font: 700 1.75rem/1 var(--display); }
 .zoom:hover img { filter: brightness(0.88); }
 .zoom:hover::after { background: var(--blue); }
-.lightbox { margin: auto; padding: 0; border: 0; border-radius: 28px; background: #fff; color: var(--ink); width: min(92vw, 824px); max-height: 94vh; }
-.lightbox::backdrop { background: rgb(20 33 61 / 0.8); }
-.lightbox__in { padding: 12px; }
-.lightbox img { display: block; margin: 0 auto; border-radius: 18px; width: auto; max-width: 100%; height: auto; max-height: 70vh; }
-.lightbox p { margin: 10px 8px 8px; font: 700 1.125rem/1.2 var(--display); }
-.lightbox__nav { display: flex; gap: 8px; }
-.lightbox__nav button { padding: 10px 20px 8px; border: 0; border-radius: 99px; background: var(--tint); color: var(--ink); font: 700 1rem/1.2 var(--display); cursor: pointer; }
-.lightbox__nav button:last-child { margin-left: auto; background: var(--ink); color: #fff; }
-.lightbox__nav button:hover { background: var(--blue); color: #fff; }
 .fleet figcaption { font: 700 1.0625rem/1.2 var(--display); padding: 8px 4px 0; }
 
 /* Kontakt */
